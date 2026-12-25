@@ -1,28 +1,28 @@
 class Soapdeck < Formula
   desc "Desktop client for testing SOAP web services, with WS-Security and mTLS"
   homepage "https://soapdeck.dev"
-  version "1.0.6"
+  version "1.0.7"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/soapdeck/soapdeck/releases/download/v1.0.6/soapdeck-v1.0.6-darwin-arm64.tar.gz"
-      sha256 "1c1e59b9016b98916a1e1479fefb8cd1dd27011d27ca6e8a4c5fdd53834ea34b"
+      url "https://github.com/soapdeck/soapdeck/releases/download/v1.0.7/soapdeck-v1.0.7-darwin-arm64.tar.gz"
+      sha256 "c1a1fc6652a6d55706b571e3020e0896a690595e0b6360d5a9b8d2a31ea751d5"
     end
     on_intel do
-      url "https://github.com/soapdeck/soapdeck/releases/download/v1.0.6/soapdeck-v1.0.6-darwin-amd64.tar.gz"
-      sha256 "91e94eb0c0c5620e402ae7fb73cca55c88dca23f9973cd6f0567c057a9bb1a30"
+      url "https://github.com/soapdeck/soapdeck/releases/download/v1.0.7/soapdeck-v1.0.7-darwin-amd64.tar.gz"
+      sha256 "4f1f94771c4091e95f01d1af80d30e0f144924859d905a7f209cd0b5ee54d19a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/soapdeck/soapdeck/releases/download/v1.0.6/soapdeck-v1.0.6-linux-arm64.tar.gz"
-      sha256 "de9eed61a3860f870d1845cb6ab858b922a9ef314d8c3bddc5b9437dfdbc8ec7"
+      url "https://github.com/soapdeck/soapdeck/releases/download/v1.0.7/soapdeck-v1.0.7-linux-arm64.tar.gz"
+      sha256 "3911d5b1469c49be711cf379263d5be2d3ac3e27a2afcaef82faf47b302ffd87"
     end
     on_intel do
-      url "https://github.com/soapdeck/soapdeck/releases/download/v1.0.6/soapdeck-v1.0.6-linux-amd64.tar.gz"
-      sha256 "826b5bf601c571c4d66c1fa1a103b8f6b79c24e76f4ac35e2438de826015c412"
+      url "https://github.com/soapdeck/soapdeck/releases/download/v1.0.7/soapdeck-v1.0.7-linux-amd64.tar.gz"
+      sha256 "2a3e54ec3ed7e78f6aedd76b659b9e2fcc2a035cd05bbe7d48e344f548053839"
     end
   end
 
